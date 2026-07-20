@@ -21,7 +21,7 @@ export default function MembershipCard({ large = false }: MembershipCardProps) {
         </div>
         
         <div className="horizontal-id-card__logo-box">
-          <img src="/images/mnvs-logo.jpg" alt="MNS Logo" className="horizontal-id-card__logo" />
+          <img src="/images/mnvs_logo_final.jpg" alt="MNS Logo" className="horizontal-id-card__logo" />
         </div>
         
         <div className="horizontal-id-card__party-text">
