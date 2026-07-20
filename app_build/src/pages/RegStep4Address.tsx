@@ -15,7 +15,7 @@ export default function RegStep4Address() {
       transition={{ duration: 0.35 }}
     >
       <SaffronHeader compact subtitle={t('nav.step4')} />
-      <StepIndicator currentStep={4} />
+      <StepIndicator currentStep={5} />
 
       <div className="page__content">
         <h2 className="page__title">{t('step4.title')}</h2>
@@ -95,7 +95,7 @@ export default function RegStep4Address() {
         </div>
 
         <FormButton
-          backPath="/register/step-3"
+          backPath="/register/step-photo"
           nextPath="/register/step-5"
           nextLabel={t('step4.btn')}
         />

@@ -117,7 +117,7 @@ export default function RegStep3Personal() {
 
         <FormButton
           backPath="/register/step-2"
-          nextPath="/register/step-4"
+          nextPath="/register/step-photo"
           nextLabel={t('form.continue')}
         />
       </div>

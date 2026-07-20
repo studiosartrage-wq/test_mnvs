@@ -53,3 +53,17 @@ export interface NavPage {
   label: string;
   shortLabel: string;
 }
+
+export interface MockMember {
+  id: number;
+  name: string;
+  gender: 'M' | 'F';
+  age: number;
+  district: string;
+  taluka: string;
+  occupation: string;
+  education: string;
+  joinDate: string;
+  status: 'Active' | 'Pending';
+  membershipId: string;
+}

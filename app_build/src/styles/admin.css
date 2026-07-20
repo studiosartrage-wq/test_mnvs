@@ -464,3 +464,207 @@
   animation: badgePulse 2s infinite;
   white-space: nowrap;
 }
+
+/* ═══════════════════════════════════════════════
+   ADMIN MEMBERS — FILTERS + TABLE + PAGINATION
+   ═══════════════════════════════════════════════ */
+.admin__filters {
+  display: flex;
+  gap: 12px;
+  padding: 20px;
+  background: var(--dark-card);
+  border-radius: var(--radius-lg);
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.admin__filters-search {
+  flex: 1;
+  min-width: 200px;
+}
+
+.admin__filters-input {
+  width: 100%;
+  padding: 10px 16px;
+  background: var(--dark-bg);
+  border: 1px solid var(--dark-border);
+  border-radius: var(--radius-md);
+  color: var(--dark-text);
+  font-size: 14px;
+}
+
+.admin__filters-input:focus {
+  border-color: var(--saffron);
+  outline: none;
+}
+
+.admin__filters-select {
+  padding: 10px 14px;
+  background: var(--dark-bg);
+  border: 1px solid var(--dark-border);
+  border-radius: var(--radius-md);
+  color: var(--dark-text);
+  font-size: 13px;
+  cursor: pointer;
+  min-width: 140px;
+}
+
+.admin__filters-select:focus {
+  border-color: var(--saffron);
+  outline: none;
+}
+
+.admin__results-count {
+  font-size: 13px;
+  color: var(--dark-text-muted);
+  margin-bottom: 12px;
+  padding-left: 4px;
+}
+
+.admin__results-count strong {
+  color: var(--saffron);
+}
+
+.admin__table-wrapper {
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--dark-border);
+}
+
+.admin__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.admin__table thead {
+  background: #1e1e1e;
+}
+
+.admin__table th {
+  text-align: left;
+  padding: 14px 16px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--dark-text-muted);
+  border-bottom: 1px solid var(--dark-border);
+  white-space: nowrap;
+}
+
+.admin__table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--dark-border);
+  color: var(--dark-text);
+  white-space: nowrap;
+}
+
+.admin__table-row--even td {
+  background: rgba(255,255,255,0.02);
+}
+
+.admin__table tbody tr:hover td {
+  background: rgba(217, 83, 30, 0.06);
+}
+
+.admin__table-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+
+.admin__table-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--saffron);
+  color: var(--white);
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.admin__table-status {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: var(--radius-full);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.admin__table-status--active {
+  background: rgba(46, 125, 50, 0.15);
+  color: #4caf50;
+}
+
+.admin__table-status--pending {
+  background: rgba(255, 152, 0, 0.15);
+  color: #ff9800;
+}
+
+.admin__table-id {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--dark-text-muted);
+}
+
+/* Pagination */
+.admin__pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 20px 0;
+}
+
+.admin__pagination-btn {
+  padding: 8px 16px;
+  background: var(--dark-card);
+  border: 1px solid var(--dark-border);
+  border-radius: var(--radius-md);
+  color: var(--dark-text);
+  font-size: 13px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.admin__pagination-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.admin__pagination-btn:hover:not(:disabled) {
+  border-color: var(--saffron);
+  color: var(--saffron);
+}
+
+.admin__pagination-num {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  background: var(--dark-card);
+  border: 1px solid var(--dark-border);
+  color: var(--dark-text);
+  font-size: 13px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.admin__pagination-num--active {
+  background: var(--saffron);
+  border-color: var(--saffron);
+  color: var(--white);
+}
+
+.admin__pagination-num:hover:not(.admin__pagination-num--active) {
+  border-color: var(--saffron);
+}

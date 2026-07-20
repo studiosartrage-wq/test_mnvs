@@ -1,5 +1,6 @@
 import { memberData } from '../data/mockData';
 import { maharashtraPath } from '../data/maharashtraSVG';
+import { usePhoto } from '../PhotoContext';
 
 interface MembershipCardProps {
   large?: boolean;
@@ -7,6 +8,7 @@ interface MembershipCardProps {
 
 export default function MembershipCard({ large = false }: MembershipCardProps) {
   const fullName = `${memberData.name} ${memberData.middleName} ${memberData.surname}`;
+  const { photo } = usePhoto();
 
   return (
     <div className={`horizontal-id-card ${large ? 'horizontal-id-card--large' : ''}`}>
@@ -34,7 +36,6 @@ export default function MembershipCard({ large = false }: MembershipCardProps) {
 
       {/* ─── RIGHT PANEL (WHITE) ─── */}
       <div className="horizontal-id-card__right">
-        {/* Top Header inside right panel */}
         <div className="horizontal-id-card__r-header">
           <div className="horizontal-id-card__r-header-left">
             <h1 className="horizontal-id-card__name">{fullName}</h1>
@@ -42,12 +43,15 @@ export default function MembershipCard({ large = false }: MembershipCardProps) {
           </div>
           <div className="horizontal-id-card__avatar-box">
             <div className="horizontal-id-card__avatar-ring">
-              <img src="/images/avatar_placeholder.png" alt="Member" className="horizontal-id-card__avatar-img" />
+              <img
+                src={photo || '/images/avatar_placeholder.png'}
+                alt="Member"
+                className="horizontal-id-card__avatar-img"
+              />
             </div>
           </div>
         </div>
 
-        {/* Chips Grid */}
         <div className="horizontal-id-card__grid">
           <div className="horizontal-id-card__chip">
             <div className="horizontal-id-card__chip-icon">🗺️</div>
@@ -79,7 +83,6 @@ export default function MembershipCard({ large = false }: MembershipCardProps) {
           </div>
         </div>
 
-        {/* QR Code and Badges */}
         <div className="horizontal-id-card__footer">
           <div className="horizontal-id-card__badges">
             <span className="badge-pill">🏅 Top 10,000</span>

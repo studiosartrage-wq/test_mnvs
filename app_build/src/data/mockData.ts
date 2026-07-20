@@ -1,4 +1,4 @@
-import type { MemberData, DistrictData, RecentMember, HourlyData, KPICardData, NavPage } from '../types';
+import type { MemberData, DistrictData, RecentMember, HourlyData, KPICardData, NavPage, MockMember } from '../types';
 
 /* ─────────────────────────────────────────────
    MEMBER DATA (pre-filled form values)
@@ -186,14 +186,70 @@ export const districtOptions = [
    NAVIGATION PAGES for Prototype Nav
    ───────────────────────────────────────────── */
 export const navPages: NavPage[] = [
-  { path: '/', label: '1. Language Select', shortLabel: 'Language' },
+  { path: '/', label: '0. Homepage', shortLabel: 'Home' },
+  { path: '/language', label: '1. Language Select', shortLabel: 'Language' },
   { path: '/register/step-1', label: '2. Pledge + Mobile', shortLabel: 'Pledge' },
   { path: '/register/step-2', label: '3. OTP', shortLabel: 'OTP' },
   { path: '/register/step-3', label: '4. Personal Details', shortLabel: 'Personal' },
-  { path: '/register/step-4', label: '5. Address', shortLabel: 'Address' },
-  { path: '/register/step-5', label: '6. Success', shortLabel: 'Success' },
-  { path: '/whatsapp-card', label: '7. WhatsApp ID Card', shortLabel: 'WA Card' },
-  { path: '/share', label: '8. Share Stories', shortLabel: 'Share' },
-  { path: '/recovery', label: '9. Drop-off Recovery', shortLabel: 'Recovery' },
-  { path: '/admin', label: '10. Admin Dashboard', shortLabel: 'Admin' },
+  { path: '/register/step-photo', label: '5. Photo Upload', shortLabel: 'Photo' },
+  { path: '/register/step-4', label: '6. Address', shortLabel: 'Address' },
+  { path: '/register/step-5', label: '7. Success', shortLabel: 'Success' },
+  { path: '/whatsapp-card', label: '8. WhatsApp ID Card', shortLabel: 'WA Card' },
+  { path: '/share', label: '9. Share Stories', shortLabel: 'Share' },
+  { path: '/recovery', label: '10. Drop-off Recovery', shortLabel: 'Recovery' },
+  { path: '/admin', label: '11. Admin Dashboard', shortLabel: 'Admin' },
 ];
+
+/* ─────────────────────────────────────────────
+   100 MOCK MEMBERS for Admin Dashboard
+   ───────────────────────────────────────────── */
+const firstNamesMale = ['Arjun','Rohit','Sanjay','Amit','Vaibhav','Pratik','Nikhil','Suraj','Aditya','Omkar','Tejas','Rahul','Kiran','Sachin','Vinay','Mahesh','Ganesh','Prashant','Deepak','Akshay','Rajesh','Sunil','Manish','Nilesh','Tushar','Vikram','Yogesh','Sandip','Pankaj','Abhishek'];
+const firstNamesFemale = ['Priya','Sneha','Pooja','Anita','Swati','Kavita','Ruchika','Sakshi','Gauri','Neha','Pallavi','Komal','Aarti','Shruti','Manasi','Tanvi','Revati','Rupali','Madhuri','Archana'];
+const lastNames = ['Patil','Shinde','More','Jadhav','Kamble','Kulkarni','Gaikwad','Deshmukh','Pawar','Chavan','Bhosale','Mane','Thakur','Joshi','Deshpande','Sawant','Sonawane','Wagh','Nikam','Kale','Salunkhe','Ingale','Ghate','Lokhande','Shirke'];
+const talukas: Record<string, string[]> = {
+  'Mumbai City': ['Colaba','Dadar','Byculla'],
+  'Mumbai Suburban': ['Andheri','Borivali','Malad'],
+  'Thane': ['Thane','Kalwa','Dombivli'],
+  'Pune': ['Haveli','Baramati','Junnar'],
+  'Nashik': ['Nashik','Igatpuri','Trimbak'],
+  'Nagpur': ['Nagpur','Kamptee','Hingna'],
+  'Aurangabad': ['Aurangabad','Vaijapur','Kannad'],
+  'Kolhapur': ['Kolhapur','Karveer','Hatkanangle'],
+  'Solapur': ['Solapur','Pandharpur','Barshi'],
+  'Palghar': ['Palghar','Vasai','Dahanu'],
+};
+const occupations = ['Student','Business','Service (Private)','Service (Government)','Farmer','Self Employed','Professional','Homemaker'];
+const educations = ['10th Pass','12th Pass','Diploma','Graduate','Post Graduate','Doctorate'];
+const dists = Object.keys(talukas);
+
+function generateMockMembers(): MockMember[] {
+  const members: MockMember[] = [];
+  for (let i = 0; i < 100; i++) {
+    const isFemale = i % 5 === 3 || i % 5 === 4; // ~40% female
+    const firstName = isFemale
+      ? firstNamesFemale[i % firstNamesFemale.length]
+      : firstNamesMale[i % firstNamesMale.length];
+    const lastName = lastNames[i % lastNames.length];
+    const district = dists[i % dists.length];
+    const taluka = talukas[district][i % talukas[district].length];
+    const age = 18 + (i % 17);
+    const day = ((i * 3) % 28) + 1;
+    const month = ((i * 7) % 12) + 1;
+    members.push({
+      id: i + 1,
+      name: `${firstName} ${lastName}`,
+      gender: isFemale ? 'F' : 'M',
+      age,
+      district,
+      taluka,
+      occupation: occupations[i % occupations.length],
+      education: educations[i % educations.length],
+      joinDate: `${day.toString().padStart(2,'0')}/${month.toString().padStart(2,'0')}/2026`,
+      status: i % 7 === 0 ? 'Pending' : 'Active',
+      membershipId: `MNS-2026-${(452109 + i).toString()}`,
+    });
+  }
+  return members;
+}
+
+export const mockMembers: MockMember[] = generateMockMembers();

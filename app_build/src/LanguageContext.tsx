@@ -53,6 +53,21 @@ export const translations = {
     'step4.village': 'Native Village',
     'step4.taluka': 'Taluka',
     'step4.btn': 'Submit Registration',
+
+    'nav.stepPhoto': 'Photo Upload',
+    'stepPhoto.title': 'Upload Your Photo',
+    'stepPhoto.sub': 'This photo will appear on your digital membership ID card',
+    'stepPhoto.takePhoto': 'Take Photo',
+    'stepPhoto.takeSub': 'Use your camera for a live selfie',
+    'stepPhoto.upload': 'Upload from Gallery',
+    'stepPhoto.uploadSub': 'Select an existing photo from your device',
+    'stepPhoto.capture': 'Capture',
+    'stepPhoto.retake': 'Retake / Change Photo',
+    'stepPhoto.guidelines': 'Photo Guidelines',
+    'stepPhoto.g1': 'Clear face visible, well-lit',
+    'stepPhoto.g2': 'Plain background preferred',
+    'stepPhoto.g3': 'Passport-style or selfie works',
+    'stepPhoto.g4': 'No sunglasses, hats, or group photos',
   },
   mr: {
     'nav.step1': 'प्राथमिक सदस्य नोंदणी',
@@ -96,6 +111,21 @@ export const translations = {
     'step4.village': 'मूळ गाव',
     'step4.taluka': 'तालुका',
     'step4.btn': 'नोंदणी पूर्ण करा',
+
+    'nav.stepPhoto': 'फोटो अपलोड',
+    'stepPhoto.title': 'तुमचा फोटो अपलोड करा',
+    'stepPhoto.sub': 'हा फोटो तुमच्या डिजिटल सदस्यत्व ओळखपत्रावर दिसेल',
+    'stepPhoto.takePhoto': 'फोटो काढा',
+    'stepPhoto.takeSub': 'लाईव्ह सेल्फीसाठी कॅमेरा वापरा',
+    'stepPhoto.upload': 'गॅलरीतून अपलोड करा',
+    'stepPhoto.uploadSub': 'तुमच्या डिव्हाइसवरून फोटो निवडा',
+    'stepPhoto.capture': 'कॅप्चर करा',
+    'stepPhoto.retake': 'पुन्हा काढा / बदला',
+    'stepPhoto.guidelines': 'फोटो मार्गदर्शक तत्त्वे',
+    'stepPhoto.g1': 'चेहरा स्पष्ट दिसावा, चांगला प्रकाश',
+    'stepPhoto.g2': 'साधी पार्श्वभूमी श्रेयस्कर',
+    'stepPhoto.g3': 'पासपोर्ट स्टाईल किंवा सेल्फी चालेल',
+    'stepPhoto.g4': 'सनग्लासेस, टोपी किंवा ग्रुप फोटो नको',
   }
 };
 
