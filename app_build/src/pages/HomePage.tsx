@@ -25,7 +25,7 @@ export default function HomePage() {
       {/* ─── NAVBAR ─── */}
       <nav className="homepage__nav">
         <div className="homepage__nav-left">
-          <img src="/images/mns_logo.png" alt="MNS" className="homepage__nav-logo" />
+          <img src="/images/mnvs-logo.jpg" alt="MNS" className="homepage__nav-logo" />
           <div className="homepage__nav-brand">
             <span className="homepage__nav-brand-mr">महाराष्ट्र नवनिर्माण सेना</span>
             <span className="homepage__nav-brand-en">विद्यार्थी सेना</span>
@@ -44,57 +44,37 @@ export default function HomePage() {
         </div>
       </nav>
 
-      {/* ─── HERO ─── */}
+      {/* ─── HERO SECTION ─── */}
       <section className="homepage__hero">
-        <div className="homepage__hero-bg">
-          <img src="/images/fort_sketch_bg.png" alt="" className="homepage__hero-bg-img" />
-          <div className="homepage__hero-gradient" />
-        </div>
+        <div className="homepage__hero-gradient" />
+        
         <div className="homepage__hero-content">
-          <motion.div
-            className="homepage__hero-text"
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-          >
+          <div className="homepage__hero-text">
             <span className="homepage__hero-badge">OFFICIAL DIGITAL PLATFORM</span>
+            <div style={{ marginBottom: '24px' }}>
+              <img src="/images/mnvs-logo.jpg" alt="MNVS Logo" style={{ width: '80px', borderRadius: '8px', boxShadow: '0 8px 24px rgba(217, 83, 30, 0.2)' }} />
+            </div>
             <h1 className="homepage__hero-title">
-              महाराष्ट्र नवनिर्माण सेना<br />
+              महाराष्ट्र नवनिर्माण सेना<br/>
               <span className="homepage__hero-title-accent">युवा डिजिटल सदस्यता</span>
             </h1>
             <p className="homepage__hero-divider">— महाराष्ट्रासाठी विचार • कृती • परिवर्तन —</p>
             <p className="homepage__hero-sub">
-              युवाशक्तीला संघटित, सक्षम आणि सक्षम करण्याच्या<br />
-              डिजिटल प्रवासाची सुरुवात इथून.
+              युवाशक्तीला संघटित, सक्षम आणि सक्षम करण्याच्या<br/>डिजिटल प्रवासाची सुरुवात इथून.
             </p>
+            
             <div className="homepage__hero-ctas">
-              <motion.button
-                className="homepage__cta-primary"
-                onClick={() => navigate('/language')}
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-              >
+              <button className="homepage__cta-primary" onClick={() => navigate('/language')}>
                 नोंदणी सुरू करा →
-              </motion.button>
-              <motion.button
-                className="homepage__cta-outline"
-                whileHover={{ scale: 1.03 }}
-              >
+              </button>
+              <button className="homepage__cta-outline">
                 प्लॅटफॉर्म माहिती &gt;
-              </motion.button>
+              </button>
             </div>
             <div className="homepage__hero-secure">
               🔒 सुरक्षित • अधिकृत • फक्त अधिकृत प्लॅटफॉर्म
             </div>
-          </motion.div>
-          <motion.div
-            className="homepage__hero-visual"
-            initial={{ opacity: 0, x: 40 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.7, delay: 0.2 }}
-          >
-            <img src="/images/youth_silhouette.png" alt="Youth of Maharashtra" className="homepage__hero-image" />
-          </motion.div>
+          </div>
         </div>
       </section>
 
@@ -136,7 +116,7 @@ export default function HomePage() {
 
       {/* ─── FOOTER ─── */}
       <footer className="homepage__footer">
-        <img src="/images/mns_logo.png" alt="MNS" style={{ width: 32, opacity: 0.6 }} />
+        <img src="/images/mnvs-logo.jpg" alt="MNS" style={{ width: 32, opacity: 0.6 }} />
         <span>© 2026 Maharashtra Navnirman Sena — Youth Digital Membership Platform</span>
       </footer>
     </div>

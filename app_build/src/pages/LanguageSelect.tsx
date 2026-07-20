@@ -22,7 +22,7 @@ export default function LanguageSelect() {
       <div className="language-page__header">
         <div className="language-page__pattern-overlay" style={{ backgroundImage: 'url(/images/youth_silhouette.png)' }}></div>
         <div className="language-page__emblem">
-          <img src="/images/mns_logo.png" alt="MNS Logo" className="language-page__logo-img" />
+          <img src="/images/mnvs-logo.jpg" alt="MNS Logo" className="language-page__logo-img" />
         </div>
         <div className="language-page__header-content">
           <h1 className="language-page__title">महाराष्ट्र नवनिर्माण सेना</h1>
