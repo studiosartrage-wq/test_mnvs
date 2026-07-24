@@ -25,7 +25,7 @@ export default function HomePage() {
       {/* ─── NAVBAR ─── */}
       <nav className="homepage__nav">
         <div className="homepage__nav-left">
-          <img src="/images/mnvs_logo_final.jpg" alt="MNS" className="homepage__nav-logo" />
+          <img src="https://res.cloudinary.com/dgooptuqc/image/upload/v1784540584/images_h03pny.jpg" alt="MNS" className="homepage__nav-logo" />
           <div className="homepage__nav-brand">
             <span className="homepage__nav-brand-mr">महाराष्ट्र नवनिर्माण सेना</span>
             <span className="homepage__nav-brand-en">विद्यार्थी सेना</span>
@@ -52,7 +52,7 @@ export default function HomePage() {
           <div className="homepage__hero-text">
             <span className="homepage__hero-badge">OFFICIAL DIGITAL PLATFORM</span>
             <div style={{ marginBottom: '24px' }}>
-              <img src="/images/mnvs_logo_final.jpg" alt="MNVS Logo" style={{ width: '80px', borderRadius: '8px', boxShadow: '0 8px 24px rgba(217, 83, 30, 0.2)' }} />
+              <img src="https://res.cloudinary.com/dgooptuqc/image/upload/v1784540584/images_h03pny.jpg" alt="MNVS Logo" style={{ width: '80px', borderRadius: '8px', boxShadow: '0 8px 24px rgba(217, 83, 30, 0.2)' }} />
             </div>
             <h1 className="homepage__hero-title">
               महाराष्ट्र नवनिर्माण सेना<br/>
@@ -116,7 +116,7 @@ export default function HomePage() {
 
       {/* ─── FOOTER ─── */}
       <footer className="homepage__footer">
-        <img src="/images/mnvs_logo_final.jpg" alt="MNS" style={{ width: 32, opacity: 0.6 }} />
+        <img src="https://res.cloudinary.com/dgooptuqc/image/upload/v1784540584/images_h03pny.jpg" alt="MNS" style={{ width: 32, opacity: 0.6 }} />
         <span>© 2026 Maharashtra Navnirman Sena — Youth Digital Membership Platform</span>
       </footer>
     </div>

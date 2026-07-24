@@ -46,7 +46,7 @@ export default function AdminDashboard() {
       {/* ─── HEADER ─── */}
       <header className="admin__header">
         <div className="admin__header-left">
-          <img src="/images/mnvs_logo_final.jpg" alt="MNS" style={{ width: '32px', borderRadius: '4px', marginRight: '12px' }} />
+          <img src="https://res.cloudinary.com/dgooptuqc/image/upload/v1784540584/images_h03pny.jpg" alt="MNS" style={{ width: '32px', borderRadius: '4px', marginRight: '12px' }} />
           <span className="admin__header-title">MNS Admin Portal</span>
         </div>
         <div className="admin__header-right">

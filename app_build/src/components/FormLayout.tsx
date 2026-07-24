@@ -122,7 +122,7 @@ export default function FormLayout({ children, currentStep, stepTitle, stepSubti
           {/* Mini card preview */}
           <div className="form-layout__preview-minicard">
             <div className="form-layout__preview-minicard-header">
-              <img src="/images/mnvs_logo_final.jpg" alt="MNS" style={{ width: 20 }} />
+              <img src="https://res.cloudinary.com/dgooptuqc/image/upload/v1784540584/images_h03pny.jpg" alt="MNS" style={{ width: 20 }} />
               <span>MNS Digital Card Preview</span>
             </div>
             <div className="form-layout__preview-minicard-body">

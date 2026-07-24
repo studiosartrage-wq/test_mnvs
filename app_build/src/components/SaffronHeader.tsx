@@ -19,7 +19,7 @@ export default function SaffronHeader({
       <div className="saffron-header__pattern-overlay" style={{ backgroundImage: 'url(/images/youth_silhouette.png)' }}></div>
       {showLogo && (
         <div className="saffron-header__logo">
-          <img src="/images/mnvs_logo_final.jpg" alt="MNS Logo" className="saffron-header__logo-img" />
+          <img src="https://res.cloudinary.com/dgooptuqc/image/upload/v1784540584/images_h03pny.jpg" alt="MNS Logo" className="saffron-header__logo-img" />
         </div>
       )}
       <div className="saffron-header__content">

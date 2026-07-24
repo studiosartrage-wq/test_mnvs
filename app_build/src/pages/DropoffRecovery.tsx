@@ -51,7 +51,7 @@ export default function DropoffRecovery() {
                 fontSize: '13px',
                 fontWeight: 700,
               }}>
-                <img src="/images/mnvs_logo_final.jpg" alt="MNS" style={{ width: '24px', height: '24px', borderRadius: '50%' }} />
+                <img src="https://res.cloudinary.com/dgooptuqc/image/upload/v1784540584/images_h03pny.jpg" alt="MNS" style={{ width: '24px', height: '24px', borderRadius: '50%' }} />
                 <span>MNS Official ✓</span>
               </div>
 

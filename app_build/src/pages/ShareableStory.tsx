@@ -25,7 +25,7 @@ export default function ShareableStory() {
           <PhoneFrame>
             <div className="story-screen story-screen--saffron" style={{ backgroundImage: 'url(/images/story_background.png)' }}>
               <div className="story-screen__emblem">
-                <img src="/images/mnvs_logo_final.jpg" alt="MNS Logo" style={{ width: '64px', borderRadius: '8px' }} />
+                <img src="https://res.cloudinary.com/dgooptuqc/image/upload/v1784540584/images_h03pny.jpg" alt="MNS Logo" style={{ width: '64px', borderRadius: '8px' }} />
               </div>
               <div className="story-screen__title">
                 मी MNS युवा सदस्य झालो!
@@ -84,7 +84,7 @@ export default function ShareableStory() {
 
               <div className="story-screen__footer">
                 <div className="story-screen__footer-icon">
-                  <img src="/images/mnvs_logo_final.jpg" alt="MNS" style={{ width: '24px', borderRadius: '4px' }} />
+                  <img src="https://res.cloudinary.com/dgooptuqc/image/upload/v1784540584/images_h03pny.jpg" alt="MNS" style={{ width: '24px', borderRadius: '4px' }} />
                 </div>
                 <div className="story-screen__footer-text">
                   महाराष्ट्र नवनिर्माण सेना
@@ -115,7 +115,7 @@ export default function ShareableStory() {
               </div>
               
               <div className="story-screen__icon-large" style={{ margin: '20px 0' }}>
-                 <img src="/images/mnvs_logo_final.jpg" alt="MNS" style={{ width: '80px', borderRadius: '12px', boxShadow: '0 4px 12px rgba(0,0,0,0.4)' }} />
+                 <img src="https://res.cloudinary.com/dgooptuqc/image/upload/v1784540584/images_h03pny.jpg" alt="MNS" style={{ width: '80px', borderRadius: '12px', boxShadow: '0 4px 12px rgba(0,0,0,0.4)' }} />
               </div>
               
               <div className="story-screen__title" style={{ fontSize: '24px' }}>
